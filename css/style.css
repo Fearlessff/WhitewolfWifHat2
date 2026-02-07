@@ -1,0 +1,40 @@
+/* Reset & Base */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif; }
+body { background:#F5F7FA; color:#0B0F14; overflow-x:hidden; }
+
+/* Hero Video */
+#hero { position:relative; height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.video-background video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:1; }
+.overlay { position:relative; z-index:2; text-align:left; max-width:700px; color:#0B0F14; background:rgba(255,255,255,0.15); backdrop-filter:blur(10px); padding:30px; border-radius:15px; }
+.overlay h1 { font-family:'Orbitron', sans-serif; color:#0B0F14; font-size:3rem; }
+.overlay h2 { font-family:'Space Grotesk', sans-serif; font-size:1.8rem; margin:10px 0; }
+.overlay p { margin:15px 0; }
+
+/* CTA Buttons */
+.btn { padding:15px 25px; font-size:1rem; border-radius:10px; font-weight:bold; text-decoration:none; margin-right:15px; transition:0.3s; display:inline-block; }
+.btn.red { background:#B11226; color:#fff; }
+.btn.red:hover { transform:scale(1.1); box-shadow:0 0 20px #B11226; }
+.btn.blue-outline { border:2px solid #4DEFFF; color:#4DEFFF; background:transparent; }
+.btn.blue-outline:hover { background:#4DEFFF; color:#0B0F14; }
+
+/* Countdown */
+#countdown { text-align:center; padding:80px 0; background:#0B0F14; color:#4DEFFF; }
+#timer { display:flex; justify-content:center; gap:20px; font-family:'Digital', monospace; font-size:2rem; }
+
+/* Socials */
+#socials { display:flex; justify-content:center; gap:20px; padding:40px 0; }
+.social { display:flex; align-items:center; justify-content:center; width:80px; height:80px; border-radius:50%; font-weight:bold; color:#fff; text-decoration:none; transition:0.3s; }
+.social.x { background:#1DA1F2; }
+.social.telegram { background:#0088cc; }
+.social:hover { transform:scale(1.1); }
+
+/* Snow & Wolf Eyes */
+#wolf-eyes { position:absolute; width:50px; height:20px; background:red; border-radius:50%; top:50%; left:50%; transform:translate(-50%, -50%); z-index:3; pointer-events:none; }
+
+/* Responsive Mobile Fix */
+@media(max-width:768px) {
+  .overlay { max-width:90%; padding:20px; }
+  .overlay h1 { font-size:2rem; }
+  .overlay h2 { font-size:1.2rem; }
+  #timer { flex-direction:column; gap:10px; }
+}
